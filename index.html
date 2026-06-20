@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Arena</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>GYM ARENA</h2>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#plans">Plans</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#bmi">BMI</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<header>
+    <div class="overlay"></div>
+    <div class="hero-content">
+        <h1>GYM ARENA</h1>
+        <h3>Transform Your Body</h3>
+        <p>Sweat Today, Shine Tomorrow</p>
+        <button>Join Now</button>
+    </div>
+</header>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        At Gym Arena, fitness is more than exercise — it is a commitment to becoming stronger every single day.
+    </p>
+    <p>
+        Located in Belapur, Navi Mumbai, we provide premium fitness equipment, expert trainers, and a motivating environment.
+    </p>
+    <p>
+        Whether your goal is weight loss, muscle gain, strength building, or improving overall health, we support every step.
+    </p>
+    <p>
+        Our mission is simple — help every member unlock their best physical and mental potential.
+    </p>
+</section>
+
+<section id="plans">
+    <h2>Membership Plans</h2>
+    <div class="card">
+        <h3>Basic Plan</h3>
+        <p>₹1500/month</p>
+        <p>✔ Cardio</p>
+        <p>✔ Weight Training</p>
+    </div>
+
+    <div class="card premium">
+        <h3>Premium Plan</h3>
+        <p>₹3000/month</p>
+        <p>✔ Full Access</p>
+        <p>✔ Diet Guidance</p>
+        <p>✔ Group Sessions</p>
+    </div>
+
+    <div class="card">
+        <h3>Personal Training</h3>
+        <p>₹5000/month</p>
+        <p>✔ 1-on-1 Coaching</p>
+        <p>✔ Custom Workout Plan</p>
+    </div>
+</section>
+
+<section id="testimonials">
+    <h2>What Our Members Say</h2>
+
+    <div class="card">
+        <p>⭐⭐⭐⭐⭐</p>
+        <p>"Best gym in Belapur. Trainers are very supportive and motivating."</p>
+        <h4>— Rohit Mehra</h4>
+    </div>
+
+    <div class="card">
+        <p>⭐⭐⭐⭐⭐</p>
+        <p>"Lost 12kg in 6 months. Amazing environment and equipment."</p>
+        <h4>— Priya Shah</h4>
+    </div>
+</section>
+
+<section id="bmi">
+    <h2>BMI Calculator</h2>
+    <div class="bmi-box">
+        <input type="number" id="weight" placeholder="Weight (kg)">
+        <input type="number" id="height" placeholder="Height (cm)">
+        <button onclick="calculateBMI()">Calculate BMI</button>
+        <h3 id="result"></h3>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+
+    <input type="text" id="name" placeholder="Your Name"><br>
+    <input type="email" id="email" placeholder="Your Email"><br>
+    <input type="text" id="phone" placeholder="Your Phone"><br>
+
+    <button onclick="validateForm()">Submit</button>
+    <h3 id="message"></h3>
+
+    <div class="contact-box">
+        <p>📧 gymarena16@gmail.com</p>
+        <p>📞 9987886442</p>
+        <p>📍 Belapur, Navi Mumbai</p>
+    </div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
